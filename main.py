@@ -16,7 +16,7 @@ try:
     interaction = client.interactions.create(
         model="gemini-3.8-flash",
         system_instruction=(
-            "Answer questions using only the company rules below. "
+            "Answer questions using only the rules below. "
             "If the answer isn't there, say you don't know. "
             "Always reply in the same language as the question.\n\n" + rules
          ),
